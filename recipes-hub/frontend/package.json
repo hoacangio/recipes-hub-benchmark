@@ -28,7 +28,7 @@
         "@vitejs/plugin-react": "^4.7.0",
         "@vitest/coverage-v8": "^2.1.9",
         "css-in-js": "^1.1.0",
-        "happy-dom": "^12.10.3",
+        "happy-dom": "^21.0.4",
         "typescript": "^5.9.3",
         "vite": "^5.4.21",
         "vitest": "^2.1.9"
