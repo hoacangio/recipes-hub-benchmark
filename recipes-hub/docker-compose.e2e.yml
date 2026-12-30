@@ -1,0 +1,22 @@
+services:
+  postgres:
+    container_name: recipe-hub-e2e-db
+    environment:
+      POSTGRES_DB: recipe_hub_e2e
+    volumes:
+      - postgres_e2e_data:/var/lib/postgresql/data
+
+  backend:
+    container_name: recipe-hub-e2e-backend
+    environment:
+      DATABASE_URL: postgresql://user:password@postgres:5432/recipe_hub_e2e
+
+  frontend:
+    container_name: recipe-hub-e2e-frontend
+
+volumes:
+  postgres_e2e_data:
+
+networks:
+  default:
+    name: recipe-hub-e2e-network

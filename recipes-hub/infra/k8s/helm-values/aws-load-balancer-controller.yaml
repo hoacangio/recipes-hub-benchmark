@@ -1,0 +1,7 @@
+clusterName: recipe-hub
+region: ap-southeast-1
+vpcId: vpc-REPLACE_ME
+replicaCount: 1
+serviceAccount:
+  create: true
+  name: aws-load-balancer-controller

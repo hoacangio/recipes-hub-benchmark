@@ -1,0 +1,11 @@
+node_modules
+dist
+.env
+.env.local
+playwright-report
+test-results
+coverage
+frontend/public/config.json
+backend/public/config.json
+config.json
+trivy-*.json

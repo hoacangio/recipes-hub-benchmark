@@ -1,0 +1,13 @@
+# pnpm Configuration for Recipe Hub
+
+# Disable automatic build scripts (esbuild binaries are pre-built)
+run-build-scripts = false
+
+# Allow peer dependency warnings but don't fail
+strict-peer-dependencies = false
+
+# Use shamefully-hoist to flatten dependencies where possible
+shamefully-hoist = true
+
+# Disable minimum-release-age check so newly published security patches can be installed
+minimum-release-age = 0

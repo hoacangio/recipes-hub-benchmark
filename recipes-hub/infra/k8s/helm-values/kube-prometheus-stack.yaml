@@ -1,0 +1,29 @@
+alertmanager:
+  enabled: false
+grafana:
+  resources:
+    limits:
+      cpu: 100m
+      memory: 200Mi
+kube-state-metrics:
+  resources:
+    limits:
+      cpu: 50m
+      memory: 100Mi
+kubeControllerManager:
+  enabled: false
+kubeEtcd:
+  enabled: false
+kubeScheduler:
+  enabled: false
+prometheus:
+  prometheusSpec:
+    resources:
+      limits:
+        cpu: 200m
+        memory: 400Mi
+prometheus-node-exporter:
+  resources:
+    limits:
+      cpu: 50m
+      memory: 100Mi

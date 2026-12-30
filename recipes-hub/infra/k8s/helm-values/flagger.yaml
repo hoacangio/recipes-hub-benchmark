@@ -1,0 +1,6 @@
+crd:
+  create: true
+meshProvider: kubernetes
+metricsServer: http://kube-prometheus-stack-prometheus.monitoring:9090
+rbac:
+  create: true

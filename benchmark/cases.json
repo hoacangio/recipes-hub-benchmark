@@ -1,0 +1,14 @@
+{
+    "description": "Benchmark baseline: master with autopatch overrides removed and these dependencies pinned to versions with known HIGH/CRITICAL advisories. Which findings actually appear is measured by Trivy in benchmark-baseline.yml (benchmark/baseline-findings.*).",
+    "removeRootOverrides": true,
+    "cases": [
+        { "id": "C01", "workspace": "backend", "package": "express", "version": "4.19.2", "note": "also pulls body-parser 1.20.2 and path-to-regexp 0.1.7 (transitive)" },
+        { "id": "C02", "workspace": "backend", "package": "jsonwebtoken", "version": "8.5.1", "note": "fix expected in a new major (9.x)" },
+        { "id": "C03", "workspace": "backend", "package": "multer", "version": "1.4.5-lts.1", "note": "fix expected in a new major (2.x)" },
+        { "id": "C04", "workspace": "backend", "package": "@graphql-tools/schema", "version": "10.0.0", "note": "pulls an older @graphql-tools/utils (transitive)" },
+        { "id": "C05", "workspace": "backend", "package": "lodash", "version": "4.17.20", "note": "patch-level fix; dependency not used by the code" },
+        { "id": "C06", "workspace": "backend", "package": "semver", "version": "7.5.1", "note": "patch-level fix; dependency not used by the code" },
+        { "id": "C07", "workspace": "frontend", "package": "axios", "version": "1.6.0", "note": "minor-level fix" },
+        { "id": "C08", "workspace": "frontend", "package": "react-router-dom", "version": "6.30.1", "note": "pulls react-router 6.x (transitive, fix expected in 7.x)" }
+    ]
+}
